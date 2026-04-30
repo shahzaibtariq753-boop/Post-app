@@ -1,0 +1,139 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff6a00, #ee0979, #00c9ff);
+  background-size: 400% 400%;
+  animation: bgMove 10s infinite alternate;
+  color: #0f0f0f;
+}
+
+@keyframes bgMove {
+  0% {background-position: left;}
+  100% {background-position: right;}
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+}
+
+header:hover {
+  background: rgb(0, 0, 0);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 15px;
+  
+}
+
+/* ===== CARD ===== */
+.card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  transition: 0.4s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+/* ===== INPUT ===== */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:hover, textarea:hover {
+  box-shadow: 0 0 10px #fff;
+}
+
+input:focus, textarea:focus {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px #00c9ff;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.4s;
+  margin: 5px;
+}
+
+/* Primary Button */
+.btn {
+  background: linear-gradient(45deg, #00c9ff, #92fe9d);
+  color: #000;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+}
+
+/* Edit Button */
+.btn-edit {
+  background: linear-gradient(45deg, #f7971e, #ffd200);
+}
+
+.btn-edit:hover {
+  transform: rotate(5deg) scale(1.1);
+}
+
+/* Delete Button */
+.btn-danger {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+.btn-danger:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px red;
+}
+
+/* ===== IMAGE ===== */
+.post-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+  transition: 0.4s;
+}
+
+.post-img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+/* ===== LIKE TEXT ===== */
+.like {
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.like:hover {
+  transform: scale(1.2);
+  color: #ff0000;
+}
